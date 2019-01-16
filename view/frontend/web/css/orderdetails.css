@@ -25,74 +25,78 @@
  * @copyright  Copyright (c) 2015-2016 BSS Commerce Co. ( http://bsscommerce.com )
  * @license    http://bsscommerce.com/Bss-Commerce-License.txt
 */
-.bold{
+.bold {
     font-weight: bold;
 }
-.checkout-success{
+.checkout-success {
     margin-top: 10px;
 }
-.order-date{
+.order-date {
     margin-top: 20px;
 }
-.bmess{
-    margin: 5px 0 ;
+.bmess {
+    margin: 5px 0;
     word-wrap: break-word;
     width: 50%;
 }
-.info{
+
+.info {
     float: left;
     width: 100%;
     margin: 3% 0;
 }
+
 .shipping-address,.shipping-method,.billing-address,.billing-method{
     width: 25%;
     float: left;
 }
-.box-content{
+
+.box-content {
     margin-top: 5%;
 }
-.box-title{
+
+.box-title {
     border-left: 7px solid rgb(225,221,219);
 }
-.box-des{
+.box-des {
     padding-left: 8px;
 }
-.show-order{
+.show-order {
     clear: both;
 }
-.fmess{
+.fmess {
     float: left;
     width: 50%;
     margin-top: 15px;
     margin-bottom: 50px;
 }
-.actions-order{
+.actions-order {
     float: right;
     padding-top: 15px;
     margin-right: 62px;
 }
-.reorderurl,.printurl{
+.reorderurl,.printurl {
     float: left;
     font-size: 20px;
 }
-.printurl{
+.printurl {
     padding-left: 50px;
 }
-.action-reorder:hover,.action-print:hover{
+.action-reorder:hover, .action-print:hover {
     text-decoration: none;
     color: #DF0029;
 }
-.text-under{
+.text-under {
     height: 50px;
 }
-.status{
+.status {
     margin-top:5px;
 }
 .button-continue{
     width: 50%;
-    float: right;
+    float: right ;
 }
-.button-continue .continue{
+.button-continue .continue {
     background-color: #ff5501;
     border: none;
     float: right;
@@ -101,66 +105,73 @@
     font-size: 12px;
     margin-right: 70px;
 }
-.button-continue a.action.primary{
-    border-radius: 0px;
+.button-continue a.action.primary {
+    border-radius: 0;
 }
-.button-continue .continue:hover{
+.button-continue .continue:hover {
     background-color: #ff5501;
     border:1px solid #ff5501;
 }
-table td{
+table td {
     background-color: rgb(225,221,219);
     padding: 10px 0 10px 5px;
 }
-tfoot th{
+tfoot th {
     background-color: rgb(225,221,219);
     text-align: right;
     padding-right: 50px !important;
     text-transform: uppercase;
 }
-tfoot td{
+tfoot td {
     text-align: right;
     padding-right: 40px !important;
 }
-table tbody tr td dl{
+table tbody tr td dl {
     margin-bottom: 0px;
     padding-top: 5px;
 }
-.data-item{
+.data-item {
     border-bottom: 4px solid white;
     border-top: 4px solid white;
 }
-.data-item td{
+.data-item td {
     border-right: 4px solid white;
 }
-.table-number{
+.table-number {
     text-align: right;
 }
-.data-item td:last-child{
+.data-item td:last-child {
     border-right: none;
 }
-@media only screen and (max-width: 480px){
-    .fmess,.bmess{
+@media only screen and (min-width: 768px)
+{
+    .checkout-onepage-success .ie10 .page-wrapper, .ie11 .page-wrapper {
+        height: auto !important;
+    }
+}
+
+@media only screen and (max-width: 480px) {
+    .fmess,.bmess {
          width: 100%;
     }
 
-    .button-continue{
+    .button-continue {
         width: 100%;
         margin-top: 10px;
     }
-    .fmess{
+    .fmess {
         margin-bottom: 10px;
     }
-    .actions-order,.button-continue .continue{
+    .actions-order,.button-continue .continue {
         float: none;
     }
-    .actions-order{
+    .actions-order {
         clear: both;
     }
-    .data-item{
+    .data-item {
         border-bottom: none;
     }
-    .data-item td{
+    .data-item td {
         border-right: none;
     }
 }
