@@ -28,10 +28,10 @@
 */
 ?>
 <?php /** @var $block \Bss\OrderDetails\Block\Details */ ?>
-<?php 
+<?php
 $order = $block->getOrder();
 $payment = $order->getPayment();
-$method = $payment->getMethodInstance();
+$method = $payment ? $payment->getMethodInstance() : null;
 $reorderurl = $block->getReorder();
 $printurl = $block->getPrint();
 $date = $order->getCreatedAt();
@@ -55,7 +55,7 @@ $textaftercl = '#'.$block->getAfterTextColorDetails();
         <?php endif;?>
             <p><?php echo __('We\'ll email you an order confirmation with details and tracking info.') ?></p>
     <?php endif;?>
-    <?php echo $block->getAdditionalInfoHtml() ?> 
+    <?php echo $block->getAdditionalInfoHtml() ?>
 </div>
 
 <?php if($block->isEnableDetails()):?>
@@ -77,7 +77,7 @@ $textaftercl = '#'.$block->getAfterTextColorDetails();
 
     <?php $textbefore = $block->getBeforeTextDetails() ?>
     <div><p class="bmess"><?php echo $textbefore; ?></p></div>
-    
+
     <div class="info">
         <?php if($block->isEnableShippingAddressDetails()):?>
             <?php $formatship = $block->formatShipping(); ?>
@@ -120,7 +120,7 @@ $textaftercl = '#'.$block->getAfterTextColorDetails();
             </div>
         <?php endif; ?>
         <?php if($block->isEnablePaymentMethodDetails()):?>
-            <?php $methodTitle = $method->getTitle(); ?>
+            <?php $methodTitle = $method ? $method->getTitle() : ''; ?>
             <div class="billing-method">
                 <strong class="box-title">
                     <span class="box-des"><?php echo __('Payment Method') ?></span>
@@ -144,7 +144,7 @@ $textaftercl = '#'.$block->getAfterTextColorDetails();
                     <th class="table-number"><?php echo __('Subtotal') ?></th>
                 </tr>
             </thead>
-                <?php 
+                <?php
                 $items = $order->getItemsCollection();
                 foreach ($items as $item) : ?>
                 <?php  if($item->getParentItem()) continue; ?>
@@ -158,13 +158,13 @@ $textaftercl = '#'.$block->getAfterTextColorDetails();
                         <dl>
                             <dt><?php echo $option['label'] ?></dt>
                             <dd><?php echo $option['value'] ?></dd>
-                        </dl>                      
+                        </dl>
                     <?php endforeach ?>
                     <?php endif ?>
                     </td>
-                    <td><?php echo $item->getSku();?></td> 
-                    <td class="table-number"><?php echo $block->formatPrice($item->getPrice(), true, false);?></td> 
-                    <td class="table-number"><?php echo $item->getQtyOrdered();?></td> 
+                    <td><?php echo $item->getSku();?></td>
+                    <td class="table-number"><?php echo $block->formatPrice($item->getPrice(), true, false);?></td>
+                    <td class="table-number"><?php echo $item->getQtyOrdered();?></td>
                     <td class="table-number"><?php echo $block->formatPrice($item->getRowTotal(),true,false);?></td>
                 </tr>
                  <?php
@@ -188,14 +188,14 @@ $textaftercl = '#'.$block->getAfterTextColorDetails();
                     ?>
                         <tr>
                             <td colspan="6"><?php echo $att['label'] ?></td>
-                        </tr>  
+                        </tr>
                         <?php foreach($att['value'] as $at ): $count++ ?>
                             <tr class="bundle-option">
                             <td colspan="2"><?php echo $at['qty'].' x '.$at['title'].' x '.$block->formatPrice($at['price']) ?></td>
                             <td><?php echo $sku[$count]; ?></td>
                             <td colspan="3"><?php echo __('Ordered: ').$at['qty'] * $item->getQtyOrdered(); ?></td>
                             </tr>
-                        <?php endforeach ?>         
+                        <?php endforeach ?>
                     <?php endforeach ?>
                     <?php endif ?>
             <?php endforeach ?>
@@ -205,13 +205,13 @@ $textaftercl = '#'.$block->getAfterTextColorDetails();
         </table>
     </div>
     <?php endif ?>
-    
+
     <div class="text-under">
-        <?php $textafter = $block->getAfterTextDetails() ?>   
+        <?php $textafter = $block->getAfterTextDetails() ?>
         <p class="fmess"><?php echo $textafter ?></p>
         <div class="actions-order">
             <?php if($block->canViewReorder()):?>
-            <div class="reorderurl"> 
+            <div class="reorderurl">
                 <a class="action-reorder" href="<?php echo $reorderurl?>">
                     <span><?php echo __('Re-Order') ?></span>
                 </a>
@@ -234,13 +234,13 @@ $textaftercl = '#'.$block->getAfterTextColorDetails();
     </a>
 </div>
 
-<?php if($block->isEnableDetails()): ?>    
+<?php if($block->isEnableDetails()): ?>
 <script type="text/x-magento-init">
         {
         "*": {
             "Bss_OrderDetails/js/continue": {}
             }
-        } 
+        }
 </script>
 <?php endif; ?>
 <style type="text/css">
