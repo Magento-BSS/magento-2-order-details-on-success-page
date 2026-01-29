@@ -44,6 +44,36 @@ php bin/magento setup:static-content:deploy
 
 **Step 6**: Clear cache
 
+## Other helpful Magento 2 Extensions by BSSCommerce
+
+
+☞ [Checkout Success Page](https://bsscommerce.com/magento-2-checkout-success-page-extension.html): Extend the default thank you/success page with order info, custom messages, coupon sections, and product suggestions to boost post-purchase engagement.
+
+☞ [One Step Checkout](https://bsscommerce.com/magento-2-one-step-checkout-extension.html): Streamline checkout into a single page to reduce cart abandonment and speed up the purchase process.
+
+☞ [Checkout Custom Field](https://bsscommerce.com/magento-2-checkout-custom-field-extension.html): Add custom fields during checkout (e.g., gift messages, customer notes) that appear in order details and emails.
+
+☞ [Customer Attributes](https://bsscommerce.com/magento-2-customer-attributes-extension.html): Capture richer customer data (extra profile fields) for improved account and order management.
+
+☞ [Guest to Customer](https://bsscommerce.com/magento-2-guest-to-customer-extension.html): Automatically convert guest buyers into registered customers for easier order tracking and loyalty building.
+
+☞ [Magento 2 B2B Extension Package](https://bsscommerce.com/magento-2-b2b-extensions-package.html): Scalable and advanced customer group management, tiered pricing, and streamlined B2B order workflows, ideal for growing wholesale and corporate buyers.
+
+☞ [Quick Order](https://bsscommerce.com/magento-2-wholesale-fast-order-extension.html): Let customers add multiple products to cart quickly via SKU or CSV, complementing MOQ and bulk order management.
+
+☞ [Minimum Order Quantity (MOQ)](https://bsscommerce.com/magento-2-minimum-order-quantity-extension.html): Set minimum and maximum order quantities per customer group to maintain profitability and manage bulk orders efficiently.
+
+☞ [Admin Product Preview Plus](https://bsscommerce.com/magento-2-admin-product-preview-plus-extension.html): Quickly preview product pages to verify MOQ rules and other product settings on the frontend.
+
+☞ [Admin Action Log](https://bsscommerce.com/magento-2-reward-points-extension.html): Track all backend changes to product rules, orders, and customer settings for security and accountability.
+
+☞ [Reward Points](https://bsscommerce.com/tax-per-store-view-for-magento-2.html): Implement loyalty points and rewards to incentivize repeat purchases.
+
+☞ [Multiple Wishlists](https://bsscommerce.com/magento-2-multiple-wishlists-extension.html): Allow customers to create multiple wishlists, encouraging bulk order planning.
+
+Explore the full collection of [BSS Commerce Magento 2 Extensions](https://bsscommerce.com/magento-2-extensions.html) to enhance product management, checkout, and B2B workflows.
+
+
 ## Frequently Asked Questions (FAQ)
 
 **1. Question 1:** "What information can I customize to display on the success page with this module? For example, can I hide the billing address or add promotional messages?"
